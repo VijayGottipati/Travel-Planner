@@ -1,0 +1,22 @@
+{
+  "name": "AI Travel Planner",
+  "short_name": "TravelAI",
+  "description": "AI-powered travel planning with real-time weather, interactive maps, and budget tracking",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0c29",
+  "theme_color": "#667eea",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
